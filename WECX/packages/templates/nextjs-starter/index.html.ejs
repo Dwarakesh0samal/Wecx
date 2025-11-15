@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title><%= spec.name %> — Preview</title>
+</head>
+<body>
+  <h1>Preview: <%= spec.name %></h1>
+  <p>Generated with WebApp Generator</p>
+  <div id="content">
+    <% if (spec.pages && spec.pages.length) { %>
+      <% spec.pages.forEach(function(page){ %>
+        <h2><%= page.title || page.path %></h2>
+        <pre><%= JSON.stringify(page, null, 2) %></pre>
+      <% }) %>
+    <% } %>
+  </div>
+</body>
+</html>

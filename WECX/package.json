@@ -1,0 +1,15 @@
+{
+  "name": "wecx",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "bootstrap": "./bootstrap.sh"
+  },
+  "devDependencies": {
+    "prisma": "^5.0.0"
+  }
+}

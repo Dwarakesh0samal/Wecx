@@ -1,0 +1,10 @@
+{
+  "name": "@webappgen/codegen",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "dependencies": {
+    "ejs": "^3.1.8",
+    "@octokit/rest": "^19.0.0"
+  }
+}
